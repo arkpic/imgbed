@@ -10,5 +10,5 @@
 4. 自动生成 jsDelivr 加速直链
 
 ### 图片链接格式
-https://cdn.jsdelivr.net/gh/arkpic/imgbed/img/文件名`
+https://cdn.jsdelivr.net/gh/arkpic/imgbed/img/文件名
 ⚠️ 本图床不会内置 Token，使用者需要自行生成 GitHub PAT 填入设置，请勿共用他人 Token
