@@ -19,5 +19,5 @@
 https://cdn.jsdelivr.net/gh/arkpic/imgbed/img/文件名
 
 ⚠️ 本图床不会内置 Token，使用者需要自行生成 GitHub PAT 填入设置，请勿共用他人 Token。
-⚠️ jsDelivr 为公开 CDN，上传图片任何人都可以访问，不要上传私密内容。
 
+⚠️ jsDelivr 为公开 CDN，上传图片任何人都可以访问，不要上传私密内容。
