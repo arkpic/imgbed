@@ -12,3 +12,8 @@
 ### 图片链接格式
 https://cdn.jsdelivr.net/gh/arkpic/imgbed/img/文件名
 ⚠️ 本图床不会内置 Token，使用者需要自行生成 GitHub PAT 填入设置，请勿共用他人 Token
+### 生成 GitHub PAT 步骤
+1. 打开 GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic)
+2. 新建 token，勾选 repo 权限
+3. 复制生成的 token，粘贴到图床设置里
+4. 保存后即可上传图片
