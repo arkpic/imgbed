@@ -10,7 +10,7 @@
 4. 自动生成 jsDelivr 加速直链
 
 ## 生成 GitHub PAT（Token）步骤
-1. GitHub 右上角头像 → Settings → Developer settings → Personal access tokens → Tokens (classic)
+1. GitHub 右上角头像 → Settings → Developer settings → Personal access tokens → classic(tokens)
 2. 新建 Token，勾选 repo 仓库权限
 3. 复制生成好的 Token，粘贴到图床设置
 4. 保存配置，即可上传图片
