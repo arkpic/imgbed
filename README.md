@@ -1,7 +1,7 @@
 # imgbed
 基于 GitHub Pages 的简易图床
 
-🔗 访问图床：https://arkpic.github.io/imgbed/index.html
+🔗 访问图床：https://arkpic.github.io/imgbed
 
 ## 使用说明
 1. 打开上方图床链接
